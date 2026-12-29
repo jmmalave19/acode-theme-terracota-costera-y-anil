@@ -1,0 +1,211 @@
+{
+  "name": "Terracota Costera y Añil",
+  "author": "Independent Creator",
+  "price": 0,
+  "description": "Inspired by sun-bleached Mediterranean sandstone and deep coastal cobalt waters, this light theme features a right-aligned frosted glass sidebar and rounded pill tabs. It incorporates tabler icons, a tactile panel toggle button, and a cohesive warm palette.",
+  "isDark": false,
+  "primaryColor": "#1e40af",
+  "header": {
+    "background": "#fbf8f5",
+    "titleColor": "#2c2825",
+    "subtitleColor": "#8c8279",
+    "iconColor": "#1e40af",
+    "borderColor": "#e5dcd0",
+    "height": 46,
+    "sidebarToggleBackground": "transparent",
+    "sidebarToggleIconColor": "#1e40af",
+    "sidebarToggleActiveBackground": "#e5dcd0",
+    "sidebarToggleActiveIconColor": "#1e40af",
+    "sidebarToggleBorderRadius": 10,
+    "sidebarToggleSize": 34,
+    "sidebarToggleIconSize": 16,
+    "sidebarTogglePadding": 4,
+    "sidebarToggleMarginX": 8,
+    "sidebarToggleBorderWidth": 2,
+    "sidebarToggleBorderStyle": "solid",
+    "sidebarToggleBorderColor": "#1e40af",
+    "sidebarToggleActiveBorderColor": "#1e40af",
+    "sidebarToggleIconStyle": "panel",
+    "sidebarToggleActiveRotation": 0,
+    "sidebarToggleActiveScale": 0.92,
+    "sidebarToggleTransitionMs": 200,
+    "sidebarToggleOpacity": 1,
+    "sidebarToggleShadowEnabled": true,
+    "sidebarToggleShadowColor": "#1e40af",
+    "sidebarToggleShadowBlur": 4,
+    "sidebarToggleBackdropBlur": 14
+  },
+  "activeFilesBar": {
+    "background": "#f4ede4",
+    "activeTabBackground": "#fbf8f5",
+    "inactiveTabBackground": "#ece3d6",
+    "activeTabText": "#1e40af",
+    "inactiveTabText": "#6b625b",
+    "activeTabBorder": "#1e40af",
+    "borderBottom": "#e5dcd0",
+    "style": "pill",
+    "showCloseButton": true,
+    "showFileIcons": true,
+    "tabHeight": 38,
+    "tabFontSize": 12,
+    "tabPadding": 12
+  },
+  "sidebar": {
+    "background": "#fbf8f5",
+    "headerBackground": "#f4ede4",
+    "textColor": "#2c2825",
+    "textMuted": "#8c8279",
+    "hoverBackground": "#f0e7dd",
+    "activeItemBackground": "#e5dcd0",
+    "activeItemText": "#1e40af",
+    "borderColor": "#e5dcd0",
+    "borderWidth": 1,
+    "borderStyle": "solid",
+    "borderRadius": 12,
+    "iconTint": "#1e40af",
+    "folderColor": "#c2410c",
+    "iconPack": "tabler-icons",
+    "iconColorMode": "semantic",
+    "iconSize": 16,
+    "showTreeLines": false,
+    "width": 232,
+    "style": "glass",
+    "position": "right",
+    "verticalMode": "centered",
+    "floatingOffset": 8,
+    "backdropBlur": 16,
+    "backgroundOpacity": 0.85,
+    "overlayMode": "blur",
+    "overlayColor": "#000000",
+    "overlayOpacity": 0.2,
+    "overlayBlur": 8,
+    "transitionEffect": "swing-door",
+    "transitionDuration": 300,
+    "navBackground": "#f4ede4",
+    "navIconColor": "#6b625b",
+    "navActiveBackground": "#1e40af",
+    "navActiveIconColor": "#ffffff"
+  },
+  "editor": {
+    "background": "#fbf8f5",
+    "foreground": "#2c2825",
+    "selection": "#dbeafe",
+    "lineNumbers": "#a89f94",
+    "activeLine": "#f4ede4",
+    "cursor": "#1e40af",
+    "fontSize": 13,
+    "lineHeight": 1.5,
+    "textShadow": {
+      "enabled": false,
+      "color": "#000000",
+      "opacity": 0,
+      "blur": 0,
+      "offsetX": 0,
+      "offsetY": 0
+    },
+    "syntaxShadows": {
+      "keyword": {
+        "enabled": false
+      },
+      "string": {
+        "enabled": false
+      },
+      "comment": {
+        "enabled": false
+      },
+      "function": {
+        "enabled": false
+      },
+      "number": {
+        "enabled": false
+      },
+      "variable": {
+        "enabled": false
+      },
+      "operator": {
+        "enabled": false
+      },
+      "type": {
+        "enabled": false
+      }
+    },
+    "syntaxShadowOpacity": 0.4,
+    "syntax": {
+      "keyword": "#c2410c",
+      "string": "#047857",
+      "comment": "#8c8279",
+      "function": "#1e40af",
+      "number": "#b45309",
+      "variable": "#2c2825",
+      "operator": "#4b5563",
+      "type": "#7c3aed"
+    }
+  },
+  "quickTools": {
+    "visible": true,
+    "height": 36,
+    "background": "#f4ede4",
+    "buttonBackground": "#fbf8f5",
+    "textColor": "#2c2825",
+    "accentTextColor": "#1e40af",
+    "borderColor": "#e5dcd0"
+  },
+  "ui": {
+    "popupBackground": "#fbf8f5",
+    "popupText": "#2c2825",
+    "popupActiveBackground": "#e5dcd0",
+    "popupBorderColor": "#e5dcd0",
+    "borderWidth": 1,
+    "borderStyle": "solid",
+    "buttonBackground": "#1e40af",
+    "buttonText": "#ffffff",
+    "buttonActiveBackground": "#1d4ed8",
+    "scrollbarColor": "#d1c7bc",
+    "errorColor": "#dc2626",
+    "linkColor": "#1e40af",
+    "cornerRadius": 12,
+    "backdropBlur": 12,
+    "backgroundOpacity": 0.95,
+    "overlayMode": "dark",
+    "overlayColor": "#000000",
+    "overlayOpacity": 0.3,
+    "overlayBlur": 4
+  },
+  "shadows": {
+    "enabled": true,
+    "preset": "soft",
+    "color": "#2c2825",
+    "opacity": 0.12,
+    "blur": 12,
+    "spread": 0,
+    "offsetX": 0,
+    "offsetY": 4,
+    "applyToSidebar": true,
+    "applyToWindows": true,
+    "applyToHeader": false,
+    "applyToTabs": false
+  },
+  "terminal": {
+    "background": "#fbf8f5",
+    "foreground": "#2c2825",
+    "cursor": "#1e40af",
+    "cursorAccent": "#fbf8f5",
+    "selectionBackground": "#dbeafe",
+    "black": "#3d3936",
+    "red": "#dc2626",
+    "green": "#047857",
+    "yellow": "#b45309",
+    "blue": "#c2410c",
+    "magenta": "#1e40af",
+    "cyan": "#1e40af",
+    "white": "#dad7d4",
+    "brightBlack": "#8c8279",
+    "brightRed": "#bf2427",
+    "brightGreen": "#066a51",
+    "brightYellow": "#9d4b0e",
+    "brightBlue": "#a93b10",
+    "brightMagenta": "#1c3a9c",
+    "brightCyan": "#1c3a9c",
+    "brightWhite": "#25221f"
+  }
+}

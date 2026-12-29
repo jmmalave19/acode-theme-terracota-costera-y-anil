@@ -1,0 +1,31 @@
+{
+  "id": "acode.theme.terracota_costera_y_anil",
+  "name": "Terracota Costera y Añil",
+  "main": "main.js",
+  "version": "1.0.0",
+  "readme": "readme.md",
+  "changelogs": "changelogs.md",
+  "icon": "icon.png",
+  "minVersionCode": 290,
+  "price": 0,
+  "license": "MIT",
+  "repository": "https://github.com/jmmalave19/acode-theme-terracota-costera-y-anil",
+  "keywords": [
+    "theme",
+    "acode-theme",
+    "light",
+    "free"
+  ],
+  "files": [
+    "theme.json",
+    "LICENSE",
+    "assets/fonts/tabler-icons.woff2",
+    "assets/licenses/tabler-icons-LICENSE.txt"
+  ],
+  "author": {
+    "name": "Independent Creator",
+    "email": "jta960672@hotmail.com",
+    "github": "jmmalave19"
+  },
+  "description": "Inspired by sun-bleached Mediterranean sandstone and deep coastal cobalt waters, this light theme features a right-aligned frosted glass sidebar and rounded pill tabs. It incorporates tabler icons, a tactile panel toggle button, and a cohesive warm palette."
+}
